@@ -32,8 +32,5 @@ usar_PID = 1;                       sim('Servovalvula_modelo')   % control de po
 |---|---|
 | `Servovalvula.m` | Parámetros del modelo |
 | `Servovalvula_modelo.slx` | Modelo de Simulink |
-| `docs/Reporte_Tecnico.md` | Descripción del modelo, parámetros, funciones de transferencia y resultados |
-| `resultados/` | Gráficas, diagramas y `resumen_pruebas.txt` |
-| `respaldo/` | Versiones anteriores del proyecto |
 
-El modelo y el script no comparten nombre: Simulink no permite que un modelo tenga el mismo nombre que un archivo `.m` en la ruta.
+
