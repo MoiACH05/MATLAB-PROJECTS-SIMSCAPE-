@@ -1,5 +1,5 @@
 # MATLAB-PROJECTS-SIMSCAPE-
-MATLAB projects hechos en clase de sistemas dinamicos 
+MATLAB project clase de sistemas dinamicos 11941 
 # Válvula electrohidráulica y cilindro de doble efecto
 
 Proyecto de Sistemas Dinámicos, UNAQ.
