@@ -8,10 +8,6 @@ Modelo de una válvula electrohidráulica de accionamiento directo (una etapa) q
 
 circuito RL (Simscape) → carrete (Simulink) → válvula 4/3 y cilindro (Simscape Fluids)
 
-## Requisitos
-
-MATLAB R2025a con Simulink, Simscape y Simscape Fluids.
-
 ## Uso
 
 1. En MATLAB, cambia la carpeta actual a la del proyecto.
